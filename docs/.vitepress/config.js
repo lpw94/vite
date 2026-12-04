@@ -21,6 +21,12 @@ export default defineConfig({
             { text: 'JavaScript对象属性', link: '/artcle/js5' },
             { text: 'Markdown使用教程', link: '/artcle/js6' },
           ]
+        },
+        {
+          text: '工程实践',
+          items: [
+            { text: '渗漏分析判定逻辑设计', link: '/artcle/engineering/leak-analysis' },
+          ]
         }
       ],
       footer: {
